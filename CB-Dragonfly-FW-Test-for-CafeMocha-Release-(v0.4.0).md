@@ -1,5 +1,5 @@
 
-## CB-Dragonfly 연동 클라우드 현황 및 시험 정보 (v0.3.11)
+## CB-Dragonfly 연동 클라우드 현황 및 시험 정보 (v0.3.10)
 - v0.4.0 릴리스 타겟: AWS, Azure, GCP, Alibaba, Cloudit
 
 ## CB-Dragonfly FW 의존성 및 버전
