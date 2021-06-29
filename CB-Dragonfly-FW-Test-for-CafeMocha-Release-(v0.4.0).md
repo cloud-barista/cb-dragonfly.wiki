@@ -17,7 +17,7 @@ Supported CloudOS:
 | **Google Cloud Platform**      | - | 
 | **Alibaba Cloud** |  -       |
 | **Innogrid Cloudit** |  진행중  |
-  | OpenStack Platform |  진행중(일부이슈존재)      |
+  | OpenStack Platform |  완료(일부이슈존재)      |
 
 ## CB-Tumblebug FW 기능 테스트 현황
   | 기능     | 시험현황 |
