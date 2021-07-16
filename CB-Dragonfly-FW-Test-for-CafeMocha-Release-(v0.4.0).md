@@ -19,7 +19,7 @@ Supported CloudOS:
 | Innogrid Cloudit |  완료  |
   | OpenStack Platform |  완료(일부이슈존재)      |
 
-## CB-Tumblebug FW 기능 테스트 현황
+## CB-Dragonfly FW 기능 테스트 현황
   | 기능     | 시험현황 |
   |:-------------:|:-------------:|
   | 에이전트 설치      | 완료|
