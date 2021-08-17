@@ -4,32 +4,15 @@
 
 <br>
 
-### [v0.4.0]
+### [v0.4.0 Cafe Mocha]
 - 클라우드 인프라 연동 정보 관리: https://cloud-barista.github.io/rest-api/v0.4.0/spider/ccim/
-  - 관리대상: Cloud Driver / Cloud Credential / Cloud Region:Zone / Cloud Connection
-
-- 클라우드 인프라 공통 제어 관리: https://cloud-barista.github.io/rest-api/v0.4.0/spider/cctm/
-  - 제어대상: VM Image / VM Spec / VPC/Subnet / SecurityGroup / VM KeyPair / VM
 
 
 ### [v0.3.0]
-- 클라우드 인프라 연동 정보 관리: https://cloud-barista.github.io/rest-api/v0.3.0/spider/ccim/
-  - 관리대상: Cloud Driver / Cloud Credential / Cloud Region:Zone / Cloud Connection
-
-- 클라우드 인프라 공통 제어 관리: https://cloud-barista.github.io/rest-api/v0.3.0/spider/cctm/
-  - 제어대상: VM Image / VM Spec / VPC/Subnet / SecurityGroup / VM KeyPair / VM
-
+- 멀티 클라우드 인프라 모니터링: https://documenter.getpostman.com/view/7454078/TzJu8wwi
 
 ### [v0.2.0]
-- 클라우드 인프라 연동 정보 관리: https://cloud-barista.github.io/rest-api/v0.2.0/spider/ccim/
-  - 관리대상: Cloud Driver / Cloud Credential / Cloud Region:Zone / Cloud Connection
-
-- 클라우드 인프라 공통 제어 관리: https://cloud-barista.github.io/rest-api/v0.2.0/spider/cctm/
-  - 제어대상: VM Image / VM Spec / VPC/Subnet / SecurityGroup / VM KeyPair / VM
+- 멀티 클라우드 인프라 모니터링: https://cloud-barista.github.io/rest-api/v0.2.0/spider/ccim/
 
 ### [v0.1.0]
-- 클라우드 인프라 연동 정보 관리: https://cloud-barista.github.io/rest-api/v0.1.0/spider/ccim/
-  - 관리대상: Cloud Driver / Cloud Credential / Cloud Region:Zone / Cloud Connection
-
-- 클라우드 인프라 공통 제어 관리: https://cloud-barista.github.io/rest-api/v0.1.0/spider/cctm/
-  - 제어대상: VM Image / VM Spec / VPC/Subnet / SecurityGroup / VM KeyPair / VM
+- 멀티 클라우드 인프라 모니터링: https://cloud-barista.github.io/rest-api/v0.1.0/spider/ccim/
