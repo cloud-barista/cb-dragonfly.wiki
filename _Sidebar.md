@@ -28,7 +28,6 @@
 * Developer Guide
   * [Development reference and Contributor WANTED!!](Development-reference-and-Contributor-WANTED!!)
 * Test Reports
-  * [CB-Dragonfly Overview](cb-dragonfly-overview)
   * [CB Dragonfly Cafe Mocha(v0.3.6) prelease Test](https://github.com/cloud-barista/cb-dragonfly/wiki/CB-Dragonfly-Cafe-Mocha(v0.3.6)-prelease-Test)
 * [History](cb-dragonfly-history)
 ***
