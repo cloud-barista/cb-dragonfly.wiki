@@ -26,8 +26,8 @@
              
   # collect manager configuration info
   collectManager:
-    collector_ip: 127.0.0.1                           # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
-    collector_group_count: 1                          # default collector group count
+    collector_ip: 127.0.0.1                              # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
+    collector_group_count: 1                             # default collector group count
              
   # api server configuration info
   apiServer:
@@ -35,15 +35,15 @@
              
   # monitoring interval configuration info
   monitoring:
-    agent_interval: 2                                 # agent interval (s)
-    collector_interval: 10                            # aggregate interval (s)
-    max_host_count:  5                                # maximum host count per collector
-    monitoring_policy: "agentCount"                   # "agentCount" => The number of agent, "csp" => csp group
-    default_policy: "push"                            # push, pull
+    agent_interval: 2                                    # agent interval (s)
+    collector_interval: 10                               # aggregate interval (s)
+    max_host_count:  5                                   # maximum host count per collector
+    monitoring_policy: "agentCount"                      # "agentCount" => The number of agent, "csp" => csp group
+    default_policy: "push"                               # push, pull
     puller_interval: 10
     puller_aggregate_interval: 30
-    aggregate_type: "avg"                             # min, max, avg, last
-    deploy_type: "compose"                            # deploy environment "compose" => docker-compose or others , "helm" => helm chart on k8s
+    aggregate_type: "avg"                                # min, max, avg, last
+    deploy_type: "compose"                               # deploy environment "compose" => docker-compose or others , "helm" => helm chart on k8s
 
              
   grpcServer:
