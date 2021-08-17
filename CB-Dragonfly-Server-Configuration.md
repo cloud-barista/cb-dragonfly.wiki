@@ -1,7 +1,8 @@
 - **CB-Dragonfly config.yaml 파일 설정**
 
+- **CB-Dragonfly config.yaml 파일 설정**
+
   ```
-  
   #### Config for cb-dragonfly ####
              
   # influxdb connection info
@@ -27,7 +28,7 @@
   # collect manager configuration info
   collectManager:
     collector_ip: 127.0.0.1                              # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
-    collector_group_count: 1                             # default collector group count
+    collector_group_count: 1                             
              
   # api server configuration info
   apiServer:
