@@ -35,7 +35,7 @@
         </tr>
         <tr>
             <td>cpu_sintr</td>
-            <td>CPU의 softIRQ 처리 시간</td>
+            <td>CPU의 softirq 처리 시간</td>
         </tr>
         <tr>
             <td>cpu_steal</td>
