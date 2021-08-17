@@ -19,7 +19,7 @@
              
   kafka:
     endpoint_url: cb-dragonfly-kafka
-    external_ip: {{ external_ip }}                       # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
+    external_ip: 127.0.0.1                               # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
     internal_port: 9092
     compose_external_port: 9092
     helm_external_port: 32000
