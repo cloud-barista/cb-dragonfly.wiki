@@ -16,7 +16,6 @@
     * [CLI Examples-WIP](cli-examples-wip)
   * REST API Guide
     * [REST API Specs](rest-api-specs)
-    * [REST API Examples-WIP](rest-api-examples-wip)
   * GRPC API Guide
     * [GRPC API Specs](grpc-api-specs)
     * [GRPC API Examples-WIP](grpc-api-examples-wip)
