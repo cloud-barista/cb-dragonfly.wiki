@@ -10,7 +10,6 @@
   * Window Installer
     * [Window Installer Guide](window-installer-guide)
     * [Installer Command Specs](installer-command-specs)
-    * [Installer Examples](installer-examples)
   * CLI Tool Guide
     * [CLI Command Specs](cli-command-specs)
     * [CLI Examples-WIP](cli-examples-wip)
