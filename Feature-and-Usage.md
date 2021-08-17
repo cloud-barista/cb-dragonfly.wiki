@@ -7,25 +7,22 @@
 ***
 
 ```
-그림에서 보는 바와 같이, 
-CB-Spider를 이용하여 멀티클라우드를 제어하는 주요 순서는 다음과 같다.
-    1. 연동 대상 클라우드 연결 설정 등록
-    2. VM 생성에 필요한 자원 생성
-    3. 생성 자원을 활용한 VM 생성
-    4. VM 라이프사이클 제어
+CB-Dragonfly를 이용하여 멀티클라우드를 모니터링하는 순서는 다음과 같다.
+    1. 모니터링 에이전트 설치
+    2. 모니터링 알람 임계치 설정
+    3. 모니터링 환경 설정
+    4. VM 모니터링 실시
 
 
-CB-Spider가 제공하는 주요 기능은 다음과 같고, 세부 내용은 아래와 같다. 
-    1. 멀티클라우드 연결 설정 관리(Multi-Cloud Connection Configuration Management)
-    2. 멀티클라우드 인프라 자원 제어(Multi-Cloud Infra Resource Control)
-    3. 멀티클라우드 가상머신 라이프사이클 제어(Multi-Cloud VM Lifecycle Control)
-    4. CSP API 호출 이력 정보 수집 및 제공(CSP API Call History Support)
-       ※ CSP:Cloud Service Provider
+CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은 아래와 같다. 
+    1. 모니터링 에이전트 자동 설치(Multi-Cloud Monitoring Agent Auto-Installation)
+    2. 모니터링 환경 설정(Multi-Cloud Monitoring Configuration)
+    3. VM 모니터링(Multi-Cloud VM Monitoring)
 ```
 
 ***
 
-### 1. 멀티클라우드 연결 설정 관리(Multi-Cloud Connection Configuration Management)
+### 1. 모니터링 에이전트 자동 설치(Multi-Cloud Monitoring Agent Auto-Installation)
 - 대상 클라우드(=CSP)에 연동을 위해 필요한 클라우드 정보 및 접속 정보 등을 등록하여 반복 활용한다. 
 - 이 등록 정보를 클라우드 연결 설정(Cloud Connection Configuration) 정보라 한다.
 - 클라우드 연결 설정 정보는 CB-Spider 인터페이스를 활용하여 등록/조회/삭제가 가능하다.
@@ -154,7 +151,7 @@ CB-Spider가 제공하는 주요 기능은 다음과 같고, 세부 내용은 �
 
 ***
 
-### 2. 멀티클라우드 인프라 자원 제어(Multi-Cloud Infra Resource Control)
+### 2. 모니터링 환경 설정(Multi-Cloud Monitoring Configuration)
 - 멀티클라우드 컴퓨팅 인프라(VM:Virtual Machine) 운영을 위해서 필요한 클라우드 자원을 생성 및 제어 한다.
   - [CB-Spider 통합 제어 가능한 자원 참고](Supported-Compute-Infrastructure-Resources)
 - 멀티클라우드 자원을 제어하기 위해서는 대상 클라우드의 연결 설정(Cloud Connection Configuration)의 사전 등록이 필요하다.
@@ -306,7 +303,7 @@ CB-Spider가 제공하는 주요 기능은 다음과 같고, 세부 내용은 �
 
 ***
 
-### 3. 멀티클라우드 가상머신 라이프사이클 제어(Multi-Cloud VM Lifecycle Control)
+### VM 모니터링(Multi-Cloud VM Monitoring)
 - 멀티클라우드 컴퓨팅 인프라 운영을 위해서 필요한 가상머신을 생성 및 라이프사이클을 제어한다.
 - 멀티클라우드 VM을 제어하기 위해서는 대상 클라우드의 연결 설정(Cloud Connection Configuration)의 사전 등록이 필요하다.
 - CB-Spider가 제공하는 가상머신 관련 기능은 다음과 같다.
@@ -367,9 +364,3 @@ CB-Spider가 제공하는 주요 기능은 다음과 같고, 세부 내용은 �
     }'
     ```
 - [인터페이스 규격 및 예시](CB-Spider-User-Interface)
-
-
-***
-
-### 4. CSP API 호출 이력 정보 수집 및 제공(CSP API Call History Support)
-- TBD
