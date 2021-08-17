@@ -1,7 +1,5 @@
 - **CB-Dragonfly config.yaml 파일 설정**
 
-- **CB-Dragonfly config.yaml 파일 설정**
-
   ```
   #### Config for cb-dragonfly ####
              
