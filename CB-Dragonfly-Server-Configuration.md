@@ -1,0 +1,46 @@
+- **CB-Dragonfly config.yaml 파일 설정**
+
+  ```
+  
+  #### Config for cb-dragonfly ####
+             
+  # influxdb connection info
+  influxdb:
+    endpoint_url: http://cb-dragonfly-influxdb           # endpoint for influxDB
+    internal_port: 8086
+    external_port: 28086
+    database: {{ database_name }}
+    user_name: {{ user_name }}
+    password: {{ password }}
+             
+  kapacitor:
+    endpoint_url: http://cb-dragonfly-kapacitor:9092     # endpoint to kapacitor
+             
+  kafka:
+    endpoint_url: cb-dragonfly-kafka
+    external_ip: {{ external_ip }}
+    deploy_type: {{ deploy_type }}                       # deploy environment "compose" => docker-compose or others , "helm" => helm chart on k8s
+    compose_external_port: 9092
+    helm_external_port: 32000
+    internal_port: 9092
+             
+  # collect manager configuration info
+  collectManager:
+    collector_ip: {{ collector_ip }}                     # local access endpoint to cb-dragonfly API server
+    collector_port: 8094                                 # udp port
+    collector_group_count: 1                             # default collector group count
+             
+  # api server configuration info
+  apiServer:
+    port: 9090
+             
+  # monitoring interval configuration info
+  monitoring:
+    agent_interval: 2                                    # agent interval (s)
+    collector_interval: 10                               # aggregate interval (s)
+    max_host_count:  5                                   # maximum host count per collector
+    monitoring_policy: {{ monitoring_policy }}           # "agentCount" => The number of agent, "csp" => csp group
+             
+  grpcServer:
+    port: 9999
+  ```
