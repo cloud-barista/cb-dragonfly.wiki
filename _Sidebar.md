@@ -29,6 +29,7 @@
   * [Development reference and Contributor WANTED!!](Development-reference-and-Contributor-WANTED!!)
 * Test Reports
   * [CB Dragonfly Cafe Mocha(v0.3.6) prelease Test](CB-Dragonfly-Cafe-Mocha(v0.3.6)-prelease-Test)
+  * [CB Dragonfly FW Test for CafeMocha Release (v0.4.0)](CB-Dragonfly-FW-Test-for-CafeMocha-Release-(v0.4.0))
 * [History](cb-dragonfly-history)
 ***
 * How to ...
