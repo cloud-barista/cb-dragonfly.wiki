@@ -4,7 +4,7 @@
 
 <br>
 
-### [v0.4.0 Cafe Mocha]
+### [Cafe Mocha(v0.4.0)]
 - 클라우드 인프라 연동 정보 관리: https://cloud-barista.github.io/rest-api/v0.4.0/spider/ccim/
 
 
