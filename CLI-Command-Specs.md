@@ -5,7 +5,7 @@ CBMON CLI 사용법
 * `grpc_config.yaml` 환경설정에 gRPC 연결 정보 (서버, 포트) 정보를 입력
 * `cbmon` 명령어를 통해 CLI 활용
 
-### _cbmon command resource [command flag]_
+### &nbsp;&nbsp;&nbsp;_cbmon command resource [command flag]_
 * command: `get`, `set`, `reset`
 * resource: `config`, `metric`, `ondemand-metric`, `mcis-metric`
 
