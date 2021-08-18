@@ -20,10 +20,10 @@
 
 - Go 설치
   - https://golang.org/doc/install 
-  (2020년 11월 현재 `$ sudo apt install golang` 으로 설치하면 1.10 설치됨. 이 링크에서 1.15 이상 버전으로 설치할 것(Go mod 호환성 문제))
+  (2020년 11월 현재 `$ sudo apt install golang` 으로 설치하면 1.10 설치됨. 이 링크에서 1.16 이상 버전으로 설치할 것(Go mod 호환성 문제))
      ```
-     $ wget https://golang.org/dl/go1.15.4.linux-amd64.tar.gz (설치 파일 다운로드)
-     $ sudo tar -C /usr/local -xzf go1.15.4.linux-amd64.tar.gz (압축해제)
+     $ wget https://golang.org/dl/go1.16.7.linux-amd64.tar.gz (설치 파일 다운로드)
+     $ sudo tar -C /usr/local -xzf go1.16.7.linux-amd64.tar.gz (압축해제)
      ```
   
 - Go 환경 변수 설정
