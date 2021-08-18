@@ -17,7 +17,7 @@ gRPC 서버 리퀘스트 요청 예제
 * `grpc/request` 패키지에서 gRPC 리퀘스트를 요청
 * 예제 코드
 ```
-// Test Connection
+// Initialize gRPC server connection
 monApi := request.InitMonitoringAPI()
 err := monApi.SetServerAddr("127.0.0.1:9999")
 if err != nil {
@@ -28,13 +28,10 @@ if err != nil {
 	t.Error(fmt.Sprintf("failed to connect CB-Draognfly gRPC server, error=%s", err))
 }
 
-err = testMonConfig(monApi)
+// Request to gRPC server for getting monitoring configuration
+result, err := monApi.GetMonitoringConfig()
 if err != nil {
-	t.Error(fmt.Sprintf("failed to test GET config API, error=%s", err))
-}
-err = testMonAgentInstall(monApi)
-if err != nil {
-	t.Error(fmt.Sprintf("failed to test INSTALL agent API, error=%s", err))
+	return err
 }
 ```
 
