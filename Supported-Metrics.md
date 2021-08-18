@@ -198,11 +198,11 @@
         <tr>
             <td rowspan=2>Network</td>
             <td>RTT</td>
-            <td>단일 에이전트(VM)과의 통신 속도</td>
+            <td>단일 에이전트(VM)와의 통신 속도</td>
         </tr>
         <tr>
             <td>MRTT</td>
-            <td>여러 에이전트(VM)과의 통신 속도</td>
+            <td>여러 에이전트(VM)와의 통신 속도</td>
         </tr>
     </tbody>
 </table>
