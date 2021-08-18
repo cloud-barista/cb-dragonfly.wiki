@@ -11,7 +11,7 @@ CBMON CLI 사용법
 
 CBMON CLI 사용 예제
 --
-* cbmon get config
+* `cbmon get config` 명령어 실행
 * 예제 결과값
 ```
 {
