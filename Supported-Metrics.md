@@ -73,7 +73,7 @@
         </tr>
         <tr>
             <td>mem_shared</td>
-            <td>공유 메모리 크기</td>
+            <td>공유 메모리 용량</td>
         </tr>
         <tr>
             <td>mem_total</td>
