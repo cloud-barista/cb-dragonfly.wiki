@@ -185,7 +185,7 @@
         </tr>
         <tr>
             <td>ResetDB</td>
-            <td>데이터 베이스 삭제 시간</td>
+            <td>데이터베이스 삭제 시간</td>
         </tr>
         <tr>
             <td>DBR</td>
