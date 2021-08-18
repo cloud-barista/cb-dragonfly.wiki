@@ -5,7 +5,7 @@
 <br>
 
 ### [ Cafe Mocha (v0.4.0) ]
-- 클라우드 인프라 연동 정보 관리: https://documenter.getpostman.com/view/16665192/TzsYPVFw
+- 멀티 클라우드 인프라 모니터링: https://documenter.getpostman.com/view/16665192/TzsYPVFw
 
 
 ### [ Espresso (v0.3.0) ]
