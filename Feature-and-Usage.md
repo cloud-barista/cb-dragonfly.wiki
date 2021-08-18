@@ -17,7 +17,7 @@ CB-Dragonfly를 이용하여 멀티클라우드를 모니터링하는 순서는 
 CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은 아래와 같다. 
     1. 모니터링 에이전트 자동 설치(Multi-Cloud Monitoring Agent Auto-Installation)
     2. 모니터링 방식 및 정책 설정(Multi-Cloud Monitoring Method & Policy Configuration)
-    3. VM 모니터링(Multi-Cloud VM Monitoring)
+    3. VM 모니터링 메트릭 조회(Multi-Cloud VM Monitoring Metric Look-up)
 ```
 
 ***
