@@ -43,7 +43,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 ***
 
 ### 2. 멀티클라우드 VM 모니터링 정보 조회(Multi-Cloud VM Monitoring Metric Look-up)
-- CB-Dragonfly는 모니터링 메트릭, 모니터링 알림, CB-Dragonfly 환경 설정 정보를 API 기반으로 조회할 수 있다. 
+- CB-Dragonfly는 모니터링 메트릭, CB-Dragonfly 환경 및 알림 설정 정보를 API 기반으로 조회할 수 있다. 
 #### (1) 모니터링 메트릭 조회
 - 모니터링 메트릭은 VM 에이전트로부터 다음과 같은 모니터링 메트릭들을 수집한다.
   - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 52가지 메트릭
@@ -84,7 +84,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
     curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu/mcis-monitoring-info'
     ```
 
-#### (2) 모니터링 알림 조회
+#### (2) 모니터링 알림 설정 조회
 - 모니터링 알림 조회 기능은 사용자에게 모니터링 알람 이벤트 및 이벤트 핸들러 정보를 제공한다.
   - API 활용 예시
     ```
@@ -106,5 +106,56 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 ***
 
 ### 3. 멀티클라우드 모니터링 이상치 메트릭 알림(Multi-Cloud Monitoring Outlier Metric Alert)
-- 멀티클라우드 컴퓨팅 인프라(VM:Virtual Machine) 운영을 위해서 필요한 클라우드 자원을 생성 및 제어 한다.
-  - [CB-Spider 통합 제어 가능한 자원 참고](Supported-Compute-Infrastructure-Resources)
+- 멀티클라우드 VM 모니터링 메트릭 중 이상치가 감지될 경우 사용자에게 알림을 제공한다.
+- 알림을 위해서는 이벤트 핸들러 및 알람 태스크를 API 요청 기반으로 생성해야한다.
+
+#### (1) 이벤트 핸들러
+- 이벤트 핸들러는 알림의 종류 설정을 담당하며 Slack 및 SMTP를 제공한다.
+- Slack 이벤트 핸들러 생성을 위한 주요 API 입력 정보는 다음과 같다.
+  - 알림 발생 타입: 예시) slack
+  - 이밴트 핸들러 이름: 예시) slackHandler
+  - Slack hook url: 예시) https://hooks.slack.com/services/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
+  - Slack 채널 이름: 예시) #kapacitor-alert
+- API 활용 예시
+  ```
+  curl --location --request POST 'http://localhost:9090/dragonfly/alert/eventhandler' \
+  --form 'type="slack"' \
+  --form 'name="slackHandler"' \
+  --form 'url="https://hooks.slack.com/services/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"' \
+  --form 'channel="#kapacitor-alert"'
+  ```
+
+#### (2) 알림 태스크
+- 이벤트 태스크는 이상치가 발생하는지 워치할 메트릭의 종류와 알람 임계치 설정을 담당한다.
+- 이벤트 태스크는 normal, warning, critical의 3종 메트릭을 지원하며, 워치하고 있는 메트릭의 값이 알람 임계치을 초과할 경우 알람 임계치 설정값에 맞는 알람 메트릭을 사용자에게 제공한다.
+- 알람 태스크 생성을 위한 주요 입력 정보는 다음과 같다.
+  - 알람 태스크 이름: ex) cpualert
+  - 워치할 메트릭 타입: ex) cpu
+  - 알람 임계치 타겟 유형: ex) VM
+  - 알람 임계치 타겟 id: ex) test_vm_id
+  - 알람 주기: ex) 5m
+  - 알람 메트릭: ex) usage_idle
+  - 알람 임계치 정규식: ex) equalgreater
+  - 알람 임계치 값: ex) 10
+  - warning 알람 임계치 횟수: ex) 1
+  - critical 알람 임계치 횟수: ex) 4
+  - 알람 이벤트 유형: ex) slack
+  - 알람 이벤트 핸들러 이름: ex) slackHandler
+  - 이벤트 핸들러 메세지: ex) cpualert
+- API 활용 예시
+  ```
+  curl --location --request POST 'http://localhost:9090/dragonfly/alert/task' \
+  --form 'name="cpualert"' \
+  --form 'measurement="cpu"' \
+  --form 'target_type="VM"' \
+  --form 'target_id="test_vm"' \
+  --form 'event_duration="5m"' \
+  --form 'metric="usage_idle"' \
+  --form 'alert_math_expression="equalgreater"' \
+  --form 'alert_threshold="10"' \
+  --form 'warn_event_cnt="1"' \
+  --form 'critic_event_cnt="4"' \
+  --form 'alert_event_type="slack"' \
+  --form 'alert_event_name="slackHandler"' \
+  --form 'alert_event_message="cpualert"'
+  ```
