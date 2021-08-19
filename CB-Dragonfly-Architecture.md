@@ -30,5 +30,5 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/51115778/130042263-f4af7773-5834-47e4-8336-db591324cf5d.png">
 <br>
-<b>그림 4: 멀티 클라우드 인프라 연동 프레임워크 구조도</b>
+<b>그림 4: 멀티 클라우드 인프라 모니터링 프레임워크 상세 구조 및 동작 흐름도</b>
 </p>
