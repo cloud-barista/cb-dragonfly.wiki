@@ -38,7 +38,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
    --form 'ssh_key="{{Hash Key}}' \
    --form 'cspType="AWS"'
   ```
-- [인터페이스 규격 및 예시](CB-Spider-User-Interface)
+- [인터페이스 규격 및 예시](user-interface)
 
 ### 2. VM 모니터링 메트릭 조회(Multi-Cloud VM Monitoring Metric Look-up)
 - CB-Spider는 동적 Plug-in이 가능한 Cloud Driver 기반으로 CSP 연동 대상을 확장 가능한 구조이다. 
