@@ -7,6 +7,7 @@
 ***
 
 ```
+그림에서 보는 바와 같이,
 CB-Dragonfly를 이용하여 멀티클라우드를 모니터링하는 순서는 다음과 같다.
     1. 모니터링 에이전트 설치
     2. 모니터링 알람 임계치 설정
@@ -16,28 +17,29 @@ CB-Dragonfly를 이용하여 멀티클라우드를 모니터링하는 순서는 
 
 CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은 아래와 같다. 
     1. 모니터링 에이전트 자동 설치(Multi-Cloud Monitoring Agent Auto-Installation)
-    2. 모니터링 방식 및 정책 설정(Multi-Cloud Monitoring Method & Policy Configuration)
-    3. VM 모니터링 메트릭 조회(Multi-Cloud VM Monitoring Metric Look-up)
+    2. VM 모니터링 메트릭 조회(Multi-Cloud VM Monitoring Metric Look-up)
+    3. 멀티클라우드 모니터링 이상치 메트릭 알림(Multi-Cloud Monitoring Outlier Metric Alert)
 ```
 
 ***
 
 ### 1. 모니터링 에이전트 자동 설치(Multi-Cloud Monitoring Agent Auto-Installation)
-- 대상 클라우드(=CSP)에 연동을 위해 필요한 클라우드 정보 및 접속 정보 등을 등록하여 반복 활용한다. 
-- 이 등록 정보를 클라우드 연결 설정(Cloud Connection Configuration) 정보라 한다.
-- 클라우드 연결 설정 정보는 CB-Spider 인터페이스를 활용하여 등록/조회/삭제가 가능하다.
-- 등록된 이름을 이용한 등록은 등록된 기존 정보를 업데이트 한다.
-- 연결 설정 정보의 등록은 다음 순서로 진행할 수 있다.
+- 대상 클라우드(=CSP) VM에 모니터링 에이전트 설치를 위해 필요한 메타 데이터 정보를 입력받는다.
+- 메타 데이터 정보는 REST API를 통해 받으며 주요 정보는 다음과 같다
+  - MCIS 정보: CSP 타입, MCIS ID, 네임스페이스 ID, VM ID, IP
+  - VM 접속 정보: VM의 SSH 접속 계정, SSH 접근 키, 접속 포트
+- API 활용 예시
   ```
-  (1) Cloud Driver 정보 등록 및 관리
-  (2) Cloud Credential 정보 등록 및 관리
-  (3) Cloud Region/Zone 정보 등록 및 관리
-  (4) Cloud Connection Configuration 정보 등록 및 관리
+   curl --location -g --request POST '{{ip}}:{{port}}/dragonfly/agent/install' \
+   --form 'mcis_id="{{MCIS ID}}"' \
+   --form 'vm_id="{{VM ID}}"' \
+   --form 'public_ip="{{Public Ip}}"' \
+   --form 'user_name="{{User Name}}"' \
+   --form 'ssh_key="{{Hash Key}}' \
+   --form 'cspType="AWS"'
   ```
-  - Cloud Driver, Credential, Region/Zone 정보의 등록은 순서에 무관하며, 
-  - Cloud Connection Configuration 정보 등록은 앞의 3가지 정보를 등록한 후에 등록이 가능하다.
 
-#### (1) Cloud Driver 정보 등록 및 관리
+#### 2. VM 모니터링 메트릭 조회(Multi-Cloud VM Monitoring Metric Look-up)
 - CB-Spider는 동적 Plug-in이 가능한 Cloud Driver 기반으로 CSP 연동 대상을 확장 가능한 구조이다. 
 - 연동하고자 하는 대상 Cloud를 위해서 개발된 Cloud Driver 정보를 등록한다.
 - Cloud Driver 정보는 CB-Spider 인터페이스를 활용하여 등록/조회/삭제가 가능하다.
