@@ -12,12 +12,4 @@ cbinstaller.exe CLI 제공 기능
 --
 Monitoring installer 설치, 삭제, 시작, 중지, 재시작 기능 제공
 
-|Resource | Command|
-|:--------|:--------|
-|  |  version |
-| [resource]  |  --help |
-| install  | install / uninstall / start / stop / restart |
-| uninstall | get |
-| start | get |
-| stop | get |
-| restart | get |
+![Picture3](https://user-images.githubusercontent.com/51115778/130022386-4e0a1740-c9d9-43bf-9b5c-8c4a6d20b6bd.png)
