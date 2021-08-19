@@ -8,7 +8,7 @@
 * [Feature & Usage](feature-and-usage)
 * [User Interface](user-interface)
   * Window Monitoring Agent Installer(until Cappuccino)
-    * [Window Monitoring Agent Installer Guide](window-installer-guide)
+    * [Installer Guide](window-installer-guide)
     * [Installer Command Specs](installer-command-specs)
   * CLI Tool Guide
     * [CLI Command Specs](cli-command-specs)
