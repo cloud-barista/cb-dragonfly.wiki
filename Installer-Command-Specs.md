@@ -6,7 +6,6 @@ Window Agent Installer 사용법
 
 ### &nbsp;&nbsp;&nbsp;_cbinstaller.exe command resource [command flag]_
 * command: `--help`, `install`, `uninstall`, `start`, `stop`, `restart`
-* resource: `namespace`, `mcisID`, `cspType`
 
 cbinstaller.exe CLI 제공 기능
 --
