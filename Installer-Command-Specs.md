@@ -1,8 +1,7 @@
 
 Window Agent Installer 사용법
 --
-* `make build` 명령어를 실행해 `cbmon` 바이너리 파일을 생성
-* `grpc_config.yaml` 환경설정에 gRPC 연결 정보 (서버, 포트) 정보를 입력
+* `.\cbinstaller.exe` 명령어를 실행해 `cbinstaller.exe` 바이너리 파일을 생성
 * `cbmon` 명령어를 통해 CLI 활용
 
 ### &nbsp;&nbsp;&nbsp;_cbmon command resource [command flag]_
