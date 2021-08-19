@@ -3,7 +3,7 @@
 &nbsp; 멀티 클라우드 인프라 모니터링 프레임워크는 그림 3에서 보는 바와 같이 통합 모니터링 프레임워크 API 블록, 모니터링 정책/알람 매니저 블록, 모니터링 콜렉터 매니저 블록, 모니터링 콜러 매니저 블록으로 구성되며, 블록별 제공 기능은 다음과 같다.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/51115778/130041566-b4ddc7a5-3abe-47ff-a02f-2788084072b7.png">
+<img src="https://user-images.githubusercontent.com/51115778/130043564-1c8271fb-8e5c-48b7-89fb-5b0bf91ec10c.png">
 <br>
 <b>그림 3: 멀티 클라우드 인프라 모니터링 프레임워크 블록 구성도</b>
 </p>
