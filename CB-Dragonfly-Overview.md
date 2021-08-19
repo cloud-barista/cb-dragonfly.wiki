@@ -29,7 +29,7 @@
 운영 중인 CB-Spider 서브시스템은 연동된 멀티 클라우드 인프라 자원들의 제어를 위해서 빈번한 API 호출이 발생하며, 이와 같은 대규모 API 호출에 대한 이력 정보를 분석 및 활용하여 멀티 클라우드 인프라 활용 정책 수립 등에 활용한다.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/46367962/123529515-e2965280-d72b-11eb-8bce-f865afe18f7c.png">
+<img src="https://user-images.githubusercontent.com/69338107/129681952-d8660c83-3f3c-4c7e-9f44-db22b850ebc5.png">
 <br>
-<b>그림 2: 멀티 클라우드 인프라 연동 프레임워크 활용 개요</b>
+<b>그림 2: 멀티 클라우드 인프라 모니터링 프레임워크 활용 개요</b>
 </p>
