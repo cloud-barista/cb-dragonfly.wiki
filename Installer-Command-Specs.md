@@ -15,8 +15,9 @@ Monitoring installer 설치, 삭제, 시작, 중지, 재시작 기능 제공
 |Resource | Command|
 |:--------|:--------|
 |  |  version |
-| [resource]  |  help |
-| --help | install / uninstall / start / stop / restart |
-| namespace | get |
-| mcisID | get |
-| cspType | get |
+| [resource]  |  --help |
+| install  | install / uninstall / start / stop / restart |
+| uninstall | get |
+| start | get |
+| stop | get |
+| restart | get |
