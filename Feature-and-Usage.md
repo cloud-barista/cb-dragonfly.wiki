@@ -44,7 +44,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 
 ### 2. 멀티클라우드 VM 모니터링 메트릭 조회(Multi-Cloud VM Monitoring Metric Look-up)
 - CB-Dragonfly는 멀티클라우드 VM 에이전트로부터 모니터링 메트릭을 수집한다.
-  - 
+  - [멀티클라우드 VM 모니터링 메트릭 Specs](Supported-Metrics)
 - 연동하고자 하는 대상 Cloud를 위해서 개발된 Cloud Driver 정보를 등록한다.
 - Cloud Driver 정보는 CB-Spider 인터페이스를 활용하여 등록/조회/삭제가 가능하다.
 - 등록된 이름을 이용한 등록은 기존 정보를 업데이트 한다.
