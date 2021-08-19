@@ -48,16 +48,21 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
   - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 52가지 메트릭
   - MCIS 모니터링 메트릭: Cpu, Mem, Database, Network 등 12가지 메트릭
   - [멀티클라우드 VM 모니터링 메트릭 Specs](Supported-Metrics)
-- VM 모니터링 메트릭 조회 API는 모니터링 메트릭 값 또는 모니터링 메트릭들의 평균, 최소, 최대 값 등의 통계값을 제공한다.
-  - 모니터링 메트릭 통계치 조회 REST  API 활용 예시
+- VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 값 또는 모니터링 메트릭들의 평균, 최소, 최대 값 등의 통계값을 제공한다.
+  - 모니터링 메트릭 통계치 조회 API 활용 예시
     ```
-    curl --location -g --request GET '{{ip}}:{{port}}:9090/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/agent_ip/{{agent_ip}}/metric/network'
+    curl --location -g --request GET '{{ip}}:{{port}}:9090/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/agent_ip/{{agent ip}}/metric/{{metric name}}'
     ```
-  - 모니터링 메트릭 조회 REST  API 활용 예시
+  - 모니터링 메트릭 조회 API 활용 예시
     ```
-    curl --location -g --request GET '{{ip}}:{{port}}/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/metric/{{metric}}/info?periodType={{period type}}&statisticsCriteria={{statistics}}&duration={{duration}}'
+    curl --location -g --request GET '{{ip}}:{{port}}/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/metric/{{metric name}}/info?periodType={{period type}}&statisticsCriteria={{statistics}}&duration={{duration}}'
     ```
-- VM 모니터링 메트릭 조회 API는 모니터링 메트릭 값 또는 모니터링 메트릭들의 평균, 최소, 최대 값 등의 통계값을 제공한다.
+- MCIS 모니터링 메트릭 조회 기능은 사용자에게 MCIS 모니터링 메트릭 값을 제공한다.
+  - API 활용 예시
+    ```
+    curl --location -g --request GET '{{ip}}:{{port}}/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/agent_ip/{{agent ip}}/mcis_metric/{{metric name}}/mcis-monitoring-info'
+    ```
+- VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 값 또는 모니터링 메트릭들의 평균, 최소, 최대 값 등의 통계값을 제공한다.
 - [인터페이스 규격 및 예시](user-interface)
 
 ***
