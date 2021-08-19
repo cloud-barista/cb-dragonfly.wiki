@@ -7,6 +7,11 @@
     ```
     ![Picture1](https://user-images.githubusercontent.com/51115778/130020271-444c95dc-66c4-4c9f-b51a-093d2d3872cc.png)
 
+- Installer 설치가 완료되었다면 다음과 같은 설치 명령어를 입력한다.
+   ```
+   install monitoring agent
+   ```
+
 - Window Installer 는 Monitoring Agent 설치 후 Window Service 등록 및 Agent 구동까지 지원한다.
   
   ![Picture2](https://user-images.githubusercontent.com/51115778/130020357-c4f07446-541d-41d6-84cb-f7fa699bfb5e.png)
