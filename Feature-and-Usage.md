@@ -86,7 +86,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 
 #### (2) 모니터링 알림 조회
 - 모니터링 알림 조회 기능은 사용자에게 모니터링 알람 이벤트 및 이벤트 핸들러 정보를 제공한다.
-  - 알람 이벤트 조회 API 활용 예시
+  - API 활용 예시
     ```
     curl --location -g --request GET 'http://localhost:9090/dragonfly/alert/task/cpualert/events?level=warning'
     ```
