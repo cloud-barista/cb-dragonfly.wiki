@@ -72,17 +72,17 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
     ```
     curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/metric/cpu/info?periodType=min&statisticsCriteria=avg&duration=5m'
     ```
-  - MCIS 모니터링 메트릭 조회 기능은 사용자에게 MCIS 모니터링 메트릭 값을 제공한다.
-  - 조회시 주요 입력 정보는 다음과 같다.
-    - 네임스페이스 이름: 예시) test_namespace
-    - MCIS 이름: 예시) test_mcis_id
-    - VM 이름: 예시) test_vm_id
-    - VM 주소 정보: 예시) 0.0.0.0
-    - 조회하고자 하는 메트릭 이름: 예시) cpu
-  - API 활용 예시
-      ```
-      curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu/mcis-monitoring-info'
-      ```
+- MCIS 모니터링 메트릭 조회 기능은 사용자에게 MCIS 모니터링 메트릭 값을 제공한다.
+- 조회시 주요 입력 정보는 다음과 같다.
+  - 네임스페이스 이름: 예시) test_namespace
+  - MCIS 이름: 예시) test_mcis_id
+  - VM 이름: 예시) test_vm_id
+  - VM 주소 정보: 예시) 0.0.0.0
+  - 조회하고자 하는 메트릭 이름: 예시) cpu
+- API 활용 예시
+    ```
+    curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu/mcis-monitoring-info'
+    ```
 
 #### (2) 모니터링 알림 조회
 - 모니터링 알림 조회 기능은 사용자에게 모니터링 알람 이벤트 및 이벤트 핸들러 정보를 제공한다.
