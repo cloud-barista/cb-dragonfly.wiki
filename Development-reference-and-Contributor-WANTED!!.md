@@ -16,8 +16,8 @@
 - Database, Influx DB
 
 ### CB-Agent 필요 개념
-- REST API
-- Echo Web Server
+- Process, OS Signal
+- REST API, Echo Web Server
 - Go Routine
 - Reflect
 
