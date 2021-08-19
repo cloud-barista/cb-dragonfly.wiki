@@ -7,8 +7,8 @@
   * [CB-Dragonfly Server Configuration](cb-dragonfly-server-configuration)
 * [Feature & Usage](feature-and-usage)
 * [User Interface](user-interface)
-  * Window Installer(until Cappuccino)
-    * [Window Installer Guide](window-installer-guide)
+  * Window Monitoring Agent Installer(until Cappuccino)
+    * [Window Monitoring Agent Installer Guide](window-installer-guide)
     * [Installer Command Specs](installer-command-specs)
   * CLI Tool Guide
     * [CLI Command Specs](cli-command-specs)
