@@ -30,11 +30,11 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
   - VM 접속 정보: VM의 SSH 접속 계정, SSH 접근 키, 접속 포트
 - API 활용 예시
   ```
-   curl --location -g --request POST '{{ip}}:{{port}}/dragonfly/agent/install' \
-   --form 'mcis_id="{{MCIS ID}}"' \
-   --form 'vm_id="{{VM ID}}"' \
-   --form 'public_ip="{{Public Ip}}"' \
-   --form 'user_name="{{User Name}}"' \
+   curl --location -g --request POST 'http://localhost:9090/dragonfly/agent/install' \
+   --form 'mcis_id="test_mcis_id"' \
+   --form 'vm_id="test_vm_id"' \
+   --form 'public_ip="0.0.0.0"' \
+   --form 'user_name="user_name"' \
    --form 'ssh_key="{{Hash Key}}' \
    --form 'cspType="AWS"'
   ```
@@ -48,21 +48,34 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
   - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 52가지 메트릭
   - MCIS 모니터링 메트릭: Cpu, Mem, Database, Network 등 12가지 메트릭
   - [멀티클라우드 VM 모니터링 메트릭 Specs](Supported-Metrics)
-- VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 값 또는 모니터링 메트릭들의 평균, 최소, 최대 값 등의 통계값을 제공한다.
+- VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 또는 메트릭들의 평균, 최소, 최대 값 등의 정보를 제공한다.
   - 모니터링 메트릭 통계치 조회 API 활용 예시
     ```
-    curl --location -g --request GET '{{ip}}:{{port}}:9090/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/agent_ip/{{agent ip}}/metric/{{metric name}}'
+    curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu'
     ```
   - 모니터링 메트릭 조회 API 활용 예시
     ```
-    curl --location -g --request GET '{{ip}}:{{port}}/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/metric/{{metric name}}/info?periodType={{period type}}&statisticsCriteria={{statistics}}&duration={{duration}}'
+    curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/metric/cpu/info?periodType=min&statisticsCriteria=avg&duration=5m'
     ```
 - MCIS 모니터링 메트릭 조회 기능은 사용자에게 MCIS 모니터링 메트릭 값을 제공한다.
   - API 활용 예시
     ```
-    curl --location -g --request GET '{{ip}}:{{port}}/dragonfly/ns/{{namespace}}/mcis/{{MCIS id}}/vm/{{vm id}}/agent_ip/{{agent ip}}/mcis_metric/{{metric name}}/mcis-monitoring-info'
+    curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu/mcis-monitoring-info'
     ```
-- VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 값 또는 모니터링 메트릭들의 평균, 최소, 최대 값 등의 통계값을 제공한다.
+- 모니터링 알림 조회 기능은 사용자에게 모니터링 알람 이벤트 및 이벤트 핸들러 정보를 제공한다.
+  - 알람 이벤트 조회 API 활용 예시
+    ```
+    curl --location -g --request GET 'http://localhost:9090/dragonfly/alert/task/cpualert/events?level=warning'
+    ```
+  - 알람 이벤트 핸들러 조회 API 활용 예시
+    ```
+    curl --location --request GET 'http://localhost:9090/dragonfly/alert/eventhandlers?eventType=slack'
+    ```
+- CB-Dragonfly 환경 설정 정보 조회 기능은 사용자에게 모니터링 설정 정보를 제공한다.
+  - API 활용 예시
+    ```
+    curl --location -g --request GET 'http://localhost:9090/dragonfly/config'
+    ```
 - [인터페이스 규격 및 예시](user-interface)
 
 ***
