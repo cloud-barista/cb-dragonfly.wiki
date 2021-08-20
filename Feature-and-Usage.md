@@ -114,14 +114,14 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 - Slack 이벤트 핸들러 생성을 위한 주요 API 입력 정보는 다음과 같다.
   - 알림 발생 타입: 예시) slack
   - 이밴트 핸들러 이름: 예시) slackHandler
-  - Slack hook url: 예시) https://hooks.slack.com/services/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
+  - Slack hook url: 예시) https://hooks.slack.com/services/{{Token value}}
   - Slack 채널 이름: 예시) #kapacitor-alert
 - API 활용 예시
   ```
   curl --location --request POST 'http://localhost:9090/dragonfly/alert/eventhandler' \
   --form 'type="slack"' \
   --form 'name="slackHandler"' \
-  --form 'url="https://hooks.slack.com/services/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"' \
+  --form 'url="https://hooks.slack.com/services/{{Token value}}"' \
   --form 'channel="#kapacitor-alert"'
   ```
 
