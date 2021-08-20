@@ -13,16 +13,16 @@ CBMON CLI 사용 예제
 --
 * `cbmon get config` 명령어 실행
 * 예제 결과값
-```
-{
-  "common": {
-    "agent_interval": 2,
-    "collector_interval": 10,
-    "max_host_count": 5,
-    "monitoring_policy": "agentCount"
+  ```
+  {
+    "common": {
+      "agent_interval": 2,
+      "collector_interval": 10,
+      "max_host_count": 5,
+      "monitoring_policy": "agentCount"
+    }
   }
-}
-```
+  ```
 
 CBMON CLI 제공 기능
 --
