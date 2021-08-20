@@ -3,10 +3,10 @@ Welcome to the CB-Dragonfly wiki!
 
 ------------------ ![df_logo](https://user-images.githubusercontent.com/69338107/129680838-32d01a89-42ce-41a6-b117-ff0e72af5c84.png) ------------------
 
-## What is CB-Dragonfly?
-CB-Dragonfly is a sub-Framework of the Cloud-Barista Multi-Cloud Project.
+## CB-Dragonfly란??
+CB-Dragonfly는 클라우드 바리스타 멀티 클라우드 프로젝트(Cloud-Barista Multi-Cloud Project)의 하위 프레임워크이다.
 
-The CB-Dragonfly Mission is to monitoring all the clouds with a monitoring agent.
+CB-Dragonfly는 이종 클라우드들을 CB-Dragonfly 모니터링 에이전트과 함께 모니터링하는 것을 목표로 한다.
 
 <br>
 
@@ -15,7 +15,7 @@ The CB-Dragonfly Mission is to monitoring all the clouds with a monitoring agent
 <br>
 <br>
 
-Once you install monitoring agent, You can easily monitor Multi-Cloud.
+사용자는 CB-Dragonfly를 활용하여 CB-Dragonfly 모니터링 에이전트를 설치하면 멀티 클라우드를 쉽게 모니터링이 가능하다.
 
 <br>
 
@@ -23,7 +23,7 @@ Once you install monitoring agent, You can easily monitor Multi-Cloud.
 
 <br>
 
-## Getting Started
+## CB-Dragonfly 설치 방법
  1. Source-based: https://github.com/cloud-barista/cb-dragonfly/wiki/quick-start-guide
  2. Container-based: https://github.com/cloud-barista/cb-dragonfly/wiki/docker-based-start-guide
  3. As Cloud-Barista Bundle: https://github.com/cloud-barista/cb-dragonfly
