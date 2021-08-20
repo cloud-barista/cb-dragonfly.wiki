@@ -23,7 +23,7 @@
 - 모니터링 에이전트 블록<br>
 모니터링 에이전트 블록은 멀티 클라우드 인프라 VM의 Cpu, Memory 등의 모니터링 메트릭 지표 값들을 수집하여 CB-Dragonfly에 전달하는 역할을 수행한다. 모니터링 에이전트 블록 CB-Dragonfly의 [동작 메커니즘(Push 또는 Pull)](cb-dragonfly-features)에 따라 모니터링 메트릭 지표 값을 전달하는 방식이 다르다. CB-Dragonfly가 Push모드일 때 배포된 모니터링 에이전트 블록은 주기적으로 CB-Dragonfly에 모니터링 메트릭 지표값을 전달한다. CB-Dragonfly가 Pull모드일 때 배포된 모니터링 에이전트 블록은 CB-Dragonfly로부터 메트릭 수집 요청이 들어온 경우에 응답하는 형태로 모니터링 메트릭 지표값을 전달한다.
 
-&nbsp;상기와 같은 사용자 기능 및 블록 기능 등의 제공을 위한 멀티 클라우드 인프라 모니터링 프레임워크의 전체 상세 구조 및 동작 흐름도는 그림 5와 같다. 블록별 상세 구조 및 세부 기능은 [CB-Dragonfly 기능 절](cb-dragonfly-features)을 참고한다.
+&nbsp;상기와 같은 사용자 기능 및 블록 기능 등의 제공을 위한 멀티 클라우드 인프라 모니터링 프레임워크의 전체 상세 구조 및 동작 흐름도는 그림 4와 같다. 블록별 상세 구조 및 세부 기능은 [CB-Dragonfly 기능 절](cb-dragonfly-features)을 참고한다.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/51115778/130042263-f4af7773-5834-47e4-8336-db591324cf5d.png">
