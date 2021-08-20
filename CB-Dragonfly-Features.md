@@ -39,7 +39,7 @@ Go 언어 환경 개발자를 위한 Go API 런타임 서버 및 클라이언트
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/51115778/130161285-7101835b-6fb3-496b-8d89-5cdd3a14075b.png">
+<img src="https://user-images.githubusercontent.com/51115778/130166294-61258482-00ed-42e3-9555-7f1a55f78f71.png">
 <br>
 <b>그림 4: 모니터링 Pull 방식과 Push 방식 개념도 </b>
 </p>
@@ -47,3 +47,10 @@ Go 언어 환경 개발자를 위한 Go API 런타임 서버 및 클라이언트
 ### 3. 이상치 메트릭 사용자 알림 기능
 
 &nbsp; 멀티 클라우드 인프라 연동 프레임워크의 사용자 인터페이스는 CB-Dragonfly 사용자의 응용 개발을 위한 API와 활용을 위한 명령어를 제공한다.
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/51115778/130161285-7101835b-6fb3-496b-8d89-5cdd3a14075b.png">
+<br>
+<b>그림 4: 모니터링 Pull 방식과 Push 방식 개념도 </b>
+</p>
