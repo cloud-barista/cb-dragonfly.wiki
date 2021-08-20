@@ -11,7 +11,7 @@
 REST(Representational State Transfer) 환경 개발자를 위한 REST API 런타임 서버 및 클라이언트 라이브러리를 제공한다. 클라이언트 라이브러리 경우 별도 제공하지 않으며, 개발 언어별 REST 표준 라이브러리를 활용할 수 있다.
 
 - CB-Dragonfly gRPC API 제공 <br>
-Go 언어 환경 개발자를 위한 Go API 런타임 서버 및 클라이언트 라이브러리를 제공한다. Go 언어 개발 환경 사용자는 Go API 클라이언트 라이브러리를 활용하여 CB-Dragonfly의 하위 모듈들을 응용 개발이 가능하다. CB-Dragonfly Go API는 gRPC(google RPC) 기반으로 설계 되었으며, gRPC는 IDL(Interface Definition Language) 기반의 API 개발 방법을 제공한다.
+Go 언어 환경 개발자를 위한 gRP 서버 및 클라이언트 라이브러리를 제공한다. Go 언어 개발 환경 사용자는 gRPC 서버 클라이언트 라이브러리를 활용할 수 있다.
 
 - CB-Dragonfly CLI 도구 제공 <br>
 터미널 환경 사용자를 위한 CLI 클라이언트 도구를 제공한다. 터미널 환경 사용자는 CLI 클라이언트 도구를 활용하여 CB-Dragonfly의 기능들을 활용할 수 있다.
