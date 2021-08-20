@@ -29,4 +29,3 @@
 * [History](cb-dragonfly-history)
 ***
 * How to ...
-  * [TBD](tbd)
