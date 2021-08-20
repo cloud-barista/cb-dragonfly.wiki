@@ -121,7 +121,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
   curl --location --request POST 'http://localhost:9090/dragonfly/alert/eventhandler' \
   --form 'type="slack"' \
   --form 'name="slackHandler"' \
-  --form 'url="https://hooks.slack.com/services/{{Token value}}"' \
+  --form 'url="https://hooks.slack.com/services/{{Tokenvalue}}"' \
   --form 'channel="#kapacitor-alert"'
   ```
 
