@@ -6,34 +6,34 @@ gRPC 서버 사용법
 * cb-dragonfly FW에서 `grpc_conf.yaml` 파일을 수정해 gRPC 서버 정보 설정
 
 * grpc_config.yaml
-```#### gRPC Config for cb-dragonfly ####
-grpcServer:
-  ip: 0.0.0.0
-  port: 9999
-```
+  ```#### gRPC Config for cb-dragonfly ####
+  grpcServer:
+    ip: 0.0.0.0
+    port: 9999
+  ```
 
 gRPC 서버 리퀘스트 요청 예제
 --
 * `grpc/request` 패키지에서 gRPC 리퀘스트를 요청
 * 예제 코드
-```
-// Initialize gRPC server connection
-monApi := request.InitMonitoringAPI()
-err := monApi.SetServerAddr("127.0.0.1:9999")
-if err != nil {
-	t.Error(fmt.Sprintf("failed to set CB-Draognfly gRPC server config, error=%s", err))
-}
-err = monApi.Open()
-if err != nil {
-	t.Error(fmt.Sprintf("failed to connect CB-Draognfly gRPC server, error=%s", err))
-}
+  ```
+  // Initialize gRPC server connection
+  monApi := request.InitMonitoringAPI()
+  err := monApi.SetServerAddr("127.0.0.1:9999")
+  if err != nil {
+  	  t.Error(fmt.Sprintf("failed to set CB-Draognfly gRPC server config, error=%s", err))
+  }
+  err = monApi.Open()
+  if err != nil {
+  	  t.Error(fmt.Sprintf("failed to connect CB-Draognfly gRPC server, error=%s", err))
+  }
 
-// Request to gRPC server for getting monitoring configuration
-result, err := monApi.GetMonitoringConfig()
-if err != nil {
-	return err
-}
-```
+  // Request to gRPC server for getting monitoring configuration
+  result, err := monApi.GetMonitoringConfig()
+  if err != nil {
+	  return err
+  }
+  ```
 
 gRPC 서버 제공 기능
 --
