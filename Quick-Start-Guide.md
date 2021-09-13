@@ -6,8 +6,8 @@
 - Go 설치
 - Go 환경 변수 설정 
 - Docker/ Docker-compose 설치
-- 멀티 클라우드 모니터링 프레임워크 (cb-dragonfly) 설치
-- 멀티 클라우드 모니터링 프레임워크 (cb-dragonfly) 실행
+- 멀티클라우드 모니터링 프레임워크 (cb-dragonfly) 설치
+- 멀티클라우드 모니터링 프레임워크 (cb-dragonfly) 실행
 
 ## [설치 & 실행 상세 정보]
 
@@ -37,7 +37,7 @@
   - https://docs.docker.com/engine/install 참고
   - https://docs.docker.com/compose/install 참고
 
-- 멀티 클라우드 모니터링 프레임워크 (cb-dragonfly) 설치
+- 멀티클라우드 모니터링 프레임워크 (cb-dragonfly) 설치
 
     - Git Project Clone
 
@@ -72,7 +72,7 @@
     
     - [서버 config.yaml 설정](https://github.com/inno-cloudbarista/cb-dragonfly/wiki/cb-dragonfly-server-configuration)
 
-- 멀티 클라우드 모니터링 프레임워크 (cb-dragonfly) 실행   
+- 멀티클라우드 모니터링 프레임워크 (cb-dragonfly) 실행   
 
     - make 명령어 실행(docker-compose)
 
