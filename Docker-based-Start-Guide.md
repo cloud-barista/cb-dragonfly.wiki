@@ -9,19 +9,19 @@
      {{server IP}} cb-dragonfly-kafka cb-dragonfly-influxdb cb-dragonfly-kapacitor
   ```
 
-- **멀티 클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose 실행**
+- **멀티클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose 실행**
 
   ```
   $ cd ~/cb-dragonfly
   $ sudo make compose-up (cb-dragonfly 프로젝트 이미지 빌드 및 컨테이너 실행)
   ```
 
-- **멀티 클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose 중지**
+- **멀티클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose 중지**
 
   ```
   $ cd ~/cb-dragonfly
   $ sudo make compose-rm (cb-dragonfly 컨테이너 중지 및 삭제)
   ```
 
-- **멀티 클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose Makefile**
+- **멀티클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose Makefile**
   - https://github.com/inno-cloudbarista/cb-dragonfly/blob/master/Makefile
