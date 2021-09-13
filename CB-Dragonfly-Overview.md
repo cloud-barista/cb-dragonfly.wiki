@@ -14,7 +14,7 @@
 
 
 &nbsp;  멀티클라우드 인프라 모니터링 프레임워크(이하 CB-Dragonfly)는 단일 API 기반 통합 모니터링을 지원하기 위한 프레임워크이다. 그림 1 (b)에서 보는 바와 같이 서로 다른 클라우드 인프라 환경을 통합 모니터링하여 사용자에게 모니터링 정보를 제공한다.
-&nbsp;  CB-Dragonfly의 활용 개요는 그림 2와 같고, 세부 내용은 다음과 같다
+&nbsp;  CB-Dragonfly의 모니터링 개념도는 그림 2와 같고, 제공 기능은 다음과 같다
 
 - 모니터링 에이전트 자동 설치
 API 요청을 통해 멀티클라우드 인프라 VM에 모니터링 에이전트를 자동으로 설치한다.
@@ -25,7 +25,7 @@ CB-Dragonfly는 확장 가능한 유연한 구조이며 멀티클라우드 인�
 - 멀티클라우드 모니터링 이상치 메트릭 알림
 멀티클라우드 VM 모니터링 메트릭 중 이상치가 감지될 경우 사용자에게 Slack 또는 SMTP로 알림을 제공한다. 알림은 Warning, Critical 등의 레벨로 지원한다.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/69338107/129681952-d8660c83-3f3c-4c7e-9f44-db22b850ebc5.png">
+<img src="https://user-images.githubusercontent.com/51115778/133020908-5ed7a676-e2cd-484c-bd45-a32e9ecc12d7.png">
 <br>
-<b>그림 2: 멀티클라우드 인프라 모니터링 프레임워크 활용 개요</b>
+<b>그림 2: 멀티클라우드 인프라 모니터링 개념도</b>
 </p>
