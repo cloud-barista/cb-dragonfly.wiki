@@ -28,7 +28,7 @@ API 요청을 통해 멀티클라우드 인프라 VM에 모니터링 에이전�
 - 멀티클라우드 모니터링 이상치 메트릭 알림
 멀티클라우드 VM 모니터링 메트릭 중 이상치가 감지될 경우 사용자에게 Slack 또는 SMTP로 알림을 제공한다. 알림은 Warning, Critical 등의 레벨로 지원한다.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/51115778/133020908-5ed7a676-e2cd-484c-bd45-a32e9ecc12d7.png">
+<img src="https://user-images.githubusercontent.com/51115778/133051722-736ee9b8-a9b6-4369-9680-623ec53d7c78.png">
 <br>
 <b>그림 2: 멀티클라우드 인프라 모니터링 개념도</b>
 </p>
