@@ -4,6 +4,7 @@
  - (DF Only) cb-operator 구동 테스트 완료
  - Helm 배포 테스트 완료
 
+
 ## DF의 docker-compose 구동 방법
  (1) vim /etc/hosts (아래 내용 추가)
    {{server IP}} cb-dragonfly-kafka cb-dragonfly-influxdb cb-dragonfly-kapacitor
@@ -20,7 +21,9 @@
    ``
  (3) ${HOME}/cb-dragonfly 디렉토리에서 make compose-up 
 
+
 ## DF REST API 가이드: 첨부 CB-Dragonfly API (v0.4.3) 참고 (cb-apigw 테스트 완료한 api)
+
 
 ## Agent 수동 설치 가이드
  ### 다음과 같은 3개의 파일 필요 (설치 deb 파일, mcis 스크립트 파일, telegraf.conf 파일)
@@ -41,26 +44,23 @@
  ### 도메인 정보 등록
    - echo "{{server IP}} cb-dragonfly-kafka" >> /etc/hosts
 
- ### telegraf.conf 파일 2곳 수정: 예시 파일 참고
-   ``
+ ### telegraf.conf 파일 2곳 수정 후 $service telegraf restart 실행
    ~~~
    [global_tags]
     # dc = "us-east-1" # will tag all metrics with dc=us-east-1
     # rack = "1a"
     ## Environment variables can be used as tags, and throughout the config file
     # user = "$USER"
-    nsId = "{{ns_id}}"
-    mcisId = "{{mcis_id}}"
-    vmId = "{{vm_id}}"
+    nsId = "test_ns"
+    mcisId = "test_mcis"
+    vmId = "test_vm"
     osType = "linux"
-    cspType = "{{csp_type}}"
-    mechanism = "{{mechanism}}"
-   ~~~
+    cspType = "aws"
+    mechanism = "push"
+   ...
    [[outputs.kafka]]
     ## URLs of kafka brokers
-    brokers = ["{{broker_server}}"]
+    brokers = ["cb-dragonfly-kafka:9092"]
     ## Kafka topic for producer messages
-    topic = "{{topic}}"
+    topic = "test_ns_test_mcis_test_vm_aws"
     data_format = "json"
-  ``
- ### service telegraf restart
