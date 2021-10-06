@@ -6,7 +6,6 @@
   # influxdb connection info
   influxdb:
     endpoint_url: http://cb-dragonfly-influxdb           # endpoint for influxDB
-    internal_port: 8086
     external_port: 28086
     database: {{ database_name }}
     user_name: {{ user_name }}
@@ -14,19 +13,17 @@
     rpDuration: 4w                                       # retention Policy for DB (h, d, w), min: 1h max: 0s
              
   kapacitor:
-    endpoint_url: http://cb-dragonfly-kapacitor:9092     # endpoint to kapacitor
+    endpoint_url: http://cb-dragonfly-kapacitor       # endpoint to kapacitor
+    custom_port: 29092                                # Usage Port when DF Run-time environment(monitoring.deploy_type) is "dev"
              
   kafka:
     endpoint_url: cb-dragonfly-kafka
     external_ip: 127.0.0.1                               # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
-    internal_port: 9092
-    compose_external_port: 9092
     helm_external_port: 32000
              
   # collect manager configuration info
   collectManager:
     collector_ip: 127.0.0.1                              # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
-    collector_group_count: 1                             
              
   # api server configuration info
   apiServer:
@@ -42,9 +39,5 @@
     puller_interval: 10
     puller_aggregate_interval: 30
     aggregate_type: "avg"                                # min, max, avg, last
-    deploy_type: "compose"                               # deploy environment "compose" => docker-compose or others , "helm" => helm chart on k8s
-
-             
-  grpcServer:
-    port: 9999
+    deploy_type: "compose"                               # deploy environment => 1. docker-compose: "compose" 2. docker-compose-dev: "dev" 3. k8s: "helm"
   ```
