@@ -22,12 +22,12 @@
  - ${HOME}/cb-dragonfly 디렉토리에서 make compose-up 
 
 
-## DF REST API 가이드: [CB-Dragonfly API (v0.4.3)](https://documenter.getpostman.com/view/10735617/UUy65iwA#07ef587b-a3f3-4f4e-a5ab-5958e4251631) 참고 (cb-apigw 테스트 완료한 api)
+## DF REST API 가이드: [CB-Dragonfly API (v0.4.3)](https://documenter.getpostman.com/view/10735617/UUy65iwA#07ef587b-a3f3-4f4e-a5ab-5958e4251631) 참고
 
 
 ## Agent 수동 설치 가이드
  ### 다음과 같은 3개의 파일 필요 (설치 deb 파일, mcis 스크립트 파일, telegraf.conf 파일)
-   - 에이전트 vm에서 git clone https://github.com/cloud-barista/cb-dragonfly.git 후, 3개의 파일 추출
+   - 에이전트 vm에서 git clone https://github.com/cloud-barista/cb-dragonfly.git / v0.4.3 태크 Checkout 후, 3개의 파일 추출
    - ${HOME}/cb-dragonfly/file/pkg/ubuntu/x64/telegraf_1.16.0~dbceb930-0_amd64.deb
    - ${HOME}/cb-dragonfly/file/install_mcis_script.sh
    - ${HOME}/cb-dragonfly/file/conf/telegraf.conf
