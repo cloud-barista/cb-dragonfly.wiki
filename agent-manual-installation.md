@@ -1,16 +1,16 @@
 
-# DF v0.4.3 버전 구동 & REST API & Agent 수동 설치 방법
+## DF v0.4.3 버전 구동 & REST API & Agent 수동 설치 방법
  - rest api, cb-apigw api 테스트 완료
  - (DF Only) cb-operator 구동 테스트 완료
  - Helm 배포 테스트 완료
 
 
 ## DF의 docker-compose 구동 방법
- (1) vim /etc/hosts (아래 내용 추가)
+ - vim /etc/hosts (아래 내용 추가)
    {{server IP}} cb-dragonfly-kafka cb-dragonfly-influxdb cb-dragonfly-kapacitor
 
- (2) ${HOME}/cb-dragonfly/conf/config.yaml 내용 수정
-   ``
+ - ${HOME}/cb-dragonfly/conf/config.yaml 내용 수정
+   ~~~
    kafka:
      endpoint_url: cb-dragonfly-kafka
      kafka_ip: {{server IP}}  # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
@@ -18,8 +18,8 @@
 
    collectManager:
      collector_ip: {{server IP}} # Cloud-Barista를 설치 및 실행하는 VM/물리머신의 Public IP 주소를 기재
-   ``
- (3) ${HOME}/cb-dragonfly 디렉토리에서 make compose-up 
+   ~~~
+ - ${HOME}/cb-dragonfly 디렉토리에서 make compose-up 
 
 
 ## DF REST API 가이드: 첨부 CB-Dragonfly API (v0.4.3) 참고 (cb-apigw 테스트 완료한 api)
