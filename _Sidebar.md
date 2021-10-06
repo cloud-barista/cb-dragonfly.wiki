@@ -28,4 +28,4 @@
   * [CB Dragonfly FW Test for CafeMocha Release (v0.4.0)](CB-Dragonfly-FW-Test-for-CafeMocha-Release-(v0.4.0))
 * [History](cb-dragonfly-history)
 ***
-* How to ...
+* [How to install the monitoring agent manually](agent-manual-installation)
