@@ -232,6 +232,7 @@
         <td>Available</td>
         <td>클러스터 구성 노드의 Memory 유휴량</td>
     </tr>
+    <tr>
         <td rowspan=4>Network</td>
         <td>Rx_bytes</td>
         <td>클러스터 구성 노드의 수신 네트워크 데이터 양</td>
@@ -239,6 +240,7 @@
         <td>Rx_errors</td>
         <td>클러스터 구성 노드의 수신 네트워크의 에러 데이터 양</td>
     </tr>
+    <tr>
         <td>Tx_bytes</td>
         <td>클러스터 구성 노드의 송신 네트워크 데이터 양</td>
     </tr>
