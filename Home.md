@@ -4,9 +4,9 @@ Welcome to the CB-Dragonfly wiki!
 ------------------ ![df_logo](https://user-images.githubusercontent.com/69338107/129680838-32d01a89-42ce-41a6-b117-ff0e72af5c84.png) ------------------
 
 ## CB-Dragonfly란?
-CB-Dragonfly는 클라우드 바리스타 멀티클라우드 프로젝트(Cloud-Barista Multi-Cloud Project)의 하위 프레임워크이다.
+CB-Dragonfly는 멀티 클라우드 서비스 공통 플랫폼 프로젝트인 클라우드 바리스타의 하위 프레임워크이다.
 
-CB-Dragonfly의 목표는 이종 클라우드들을 CB-Dragonfly 모니터링 에이전트과 함께 모니터링하는 것이다.
+CB-Dragonfly의 목표는 이종 클라우드 및 이종 클라우드 연동 환경의 쿠버네티스 클러스터를 CB-Dragonfly 모니터링 에이전트과 함께 통합 모니터링하는 것이다.
 
 <br>
 
