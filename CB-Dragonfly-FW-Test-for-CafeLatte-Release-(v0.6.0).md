@@ -10,12 +10,13 @@
 
 - #### [시험 주안점]
     <table style="align-content: center">
-        <thead></thead>
+        <thead>
             <tr>
-                <td>키워드</td>
-                <td>주안점</td>
-                <td>결과</td>
+                <th>키워드</th>
+                <th>주안점</th>
+                <th>결과</th>
             </tr>
+        </thead>
         <tbody>
             <tr>
                 <td>구동 환경</td>
@@ -57,9 +58,9 @@
     <table style="align-content: center">
         <thead>
             <tr>
-                <td >환경</td>
-                <td>설치 결과</td>
-                <td>구동 결과</td>
+                <th>환경</th>
+                <th>설치 결과</th>
+                <th>구동 결과</th>
             </tr>
         </thead>
         <tbody>
@@ -230,10 +231,10 @@
     <table style="align-content: center">
         <thead>
             <tr>
-                <td>구동 환경</td>
-                <td>서비스</td>
-                <td>설치 결과</td>
-                <td>구동 결과</td>
+                <th>구동 환경</th>
+                <th>서비스</th>
+                <th>설치 결과</th>
+                <th>구동 결과</th>
             </tr>
         </thead>
         <tbody>
@@ -343,10 +344,10 @@
     <table style="align-content: center">
         <thead>
             <tr>
-                <td>서비스</td>
-                <td>모니터링 메커니즘</td>
-                <td>설치 결과</td>
-                <td>구동 결과</td>
+                <th>서비스</th>
+                <th>모니터링 메커니즘</th>
+                <th>설치 결과</th>
+                <th>구동 결과</th>
             </tr>
         </thead>
         <tbody>
@@ -432,10 +433,10 @@
     <table style="align-content: center">
         <thead>
             <tr>
-                <td>구동 환경</td>
-                <td>서비스</td>
-                <td>Scale In</td>
-                <td>Scale Out</td>
+                <th>구동 환경</th>
+                <th>서비스</th>
+                <th>Scale In</th>
+                <th>Scale Out</th>
             </tr>
         </thead>
         <tbody>
@@ -534,10 +535,10 @@
     <table>
         <thead>
             <tr>
-                <td>구동 환경</td>
-                <td>서비스</td>
-                <td>메트릭 종류</td>
-                <td>조회</td>
+                <th>구동 환경</th>
+                <th>서비스</th>
+                <th>메트릭 종류</th>
+                <th>조회</th>
             </tr>
         </thead>
         <tbody>
@@ -739,9 +740,9 @@
     <table>
         <thead>
             <tr>
-                <td>구동 환경</td>
-                <td>서비스</td>
-                <td>Aggregate</td>
+                <th>구동 환경</th>
+                <th>서비스</th>
+                <th>Aggregate</th>
             </tr>
         </thead>
         <tbody>
