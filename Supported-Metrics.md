@@ -206,3 +206,91 @@
         </tr>
     </tbody>
 </table>
+
+## MCK8S 모니터링 메트릭
+<table>
+    <thead>
+        <tr>
+            <th>분류</th>
+            <th>메트릭 종류</th>
+            <th>상세 메트릭 분류</th>
+            <th>설명</th>
+        </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td rowspan=9>Node</td>
+        <td>CPU</td>
+        <td>Usage</td>
+        <td>클러스터 구성 노드의 CPU 사용량</td>
+    </tr>
+    <tr>
+        <td rowspan=2>Memory</td>
+        <td>Usage</td>
+        <td>클러스터 구성 노드의 Memory 사용량</td>
+    </tr>
+        <td>Available</td>
+        <td>클러스터 구성 노드의 Memory 유휴량</td>
+    </tr>
+        <td rowspan=4>Network</td>
+        <td>Rx_bytes</td>
+        <td>클러스터 구성 노드의 수신 네트워크 데이터 양</td>
+    </tr>
+        <td>Rx_errors</td>
+        <td>클러스터 구성 노드의 수신 네트워크의 에러 데이터 양</td>
+    </tr>
+        <td>Tx_bytes</td>
+        <td>클러스터 구성 노드의 송신 네트워크 데이터 양</td>
+    </tr>
+    </tr>
+        <td>Tx_error</td>
+        <td>클러스터 구성 노드의 송신 네트워크 에러 데이터 양</td>
+    </tr>
+    <tr>
+        <td rowspan=2>Filesystem</td>
+        <td>Capacity</td>
+        <td>클러스터 구성 노드의 파일 시스템 전체 용량</td>
+    </tr>
+    <tr>
+        <td>Usage</td>
+        <td>클러스터 구성 노드의 파일 시스템 전체 사용량</td>
+    </tr>
+    <tr>
+        <td rowspan=8>Pod</td>
+        <td>CPU</td>
+        <td>Usage</td>
+        <td>파드 내부 컨테이너들의 CPU 사용량</td>
+    </tr>
+    <tr>
+        <td>Memory</td>
+        <td>Usage</td>
+        <td>파드 내부 컨테이너들의 Memory 사용량</td>
+    </tr>
+    <tr>
+        <td rowspan=4>Network</td>
+        <td>Rx_bytes</td>
+        <td>파드의 수신 네트워크 데이터 크기</td>
+    </tr>
+    <tr>
+        <td>Rx_errors</td>
+        <td>파드의 수신 네트워크 에러 데이터 크기</td>
+    </tr>
+    <tr>
+        <td>Tx_bytes</td>
+        <td>파드의 송신 네트워크 데이터 크기</td>
+    </tr>
+    <tr>
+        <td>Tx_errors</td>
+        <td>파드의 송신 네트워크 에러 데이터 크기</td>
+    </tr>
+    <tr>
+        <td rowspan=2>Filesystem</td>
+        <td>Rootfs_capacity</td>
+        <td>파드 내부 Root 파일 시스템의 전체 용량</td>
+    </tr>
+    <tr>
+        <td>Rootfs_used</td>
+        <td>파드 내부 Root 파일 시스템의 사용량</td>
+    </tr>
+    </tbody>
+</table>
