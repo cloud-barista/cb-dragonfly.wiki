@@ -4,7 +4,8 @@
 * Install & Start Guide
   * [Quick Start Guide](quick-start-guide)
   * [Docker-based Start Guide](docker-based-start-guide)
-  * [CB-Dragonfly Server Configuration](cb-dragonfly-server-configuration)
+  * [CB-Dragonfly Server Configuration(~affogato)](cb-dragonfly-server-configuration-affogato)
+  * [CB-Dragonfly Server Configuration(cafelatte)](cb-dragonfly-server-configuration-cafelatte)
 * [Feature & Usage](feature-and-usage)
 * [User Interface](user-interface)
   * Window Monitoring Agent Installer(until Cappuccino)
