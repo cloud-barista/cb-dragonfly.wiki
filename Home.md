@@ -19,7 +19,8 @@ CB-Dragonfly의 목표는 이종 클라우드 및 이종 클라우드 연동 환
 
 <br>
 
-![user_scenario](https://user-images.githubusercontent.com/69338107/129681952-d8660c83-3f3c-4c7e-9f44-db22b850ebc5.png)
+![Dragonfly 사용자 시나리오](https://user-images.githubusercontent.com/64886639/177666348-d00a6dc4-28ba-4196-b470-223bf21b29d6.png)
+
 
 <br>
 
