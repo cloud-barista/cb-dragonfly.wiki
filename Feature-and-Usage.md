@@ -47,8 +47,8 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 - CB-Dragonfly는 모니터링 메트릭, CB-Dragonfly 환경 및 알림 설정 정보를 API 기반으로 조회할 수 있다. 
 #### (1) 모니터링 메트릭 조회
 - 모니터링 메트릭은 VM 에이전트로부터 다음과 같은 모니터링 메트릭들을 수집한다.
-  - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 57가지 메트릭
-  - MCIS 모니터링 메트릭: Cpu, Mem, Database, Network 등 16가지 메트릭
+  - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 52가지 메트릭
+  - MCIS 모니터링 메트릭: Cpu, Mem, Database, Network 등 21가지 메트릭
   - MCK8S 모니터링 메트릭: Node, Pod 등 16가지 메트릭
   - [멀티클라우드 모니터링 메트릭 종류](Supported-Metrics)
 - VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 또는 메트릭들의 평균, 최소, 최대 값 등의 정보를 제공한다.

@@ -204,6 +204,44 @@
             <td>MRTT</td>
             <td>여러 에이전트(VM)와의 통신 속도</td>
         </tr>
+        <tr>
+            <td rowspan=5>Process</td>
+            <td>User</td>
+            <td>프로세스를 실행시킨 User 이름</td>
+        </tr>
+        <tr>
+            <td>Pid</td>
+            <td>프로세스 아이디</td>
+        </tr>
+        <tr>
+            <td>CPU Usage</td>
+            <td>프로세스가 사용 중인 CPU</td>
+        </tr>
+        <tr>
+            <td>Memory Usage</td>
+            <td>프로세스가 사용 중인 메모리</td>
+        </tr>
+        <tr>
+            <td>Command</td>
+            <td>프로세스를 실행시킨 명령어</td>
+        </tr>
+        <tr>
+            <td rowspan=4>Network</td>
+            <td>Destination IP</td>
+            <td>송신 중인 목적지 IP</td>
+        </tr>
+        <tr>
+            <td>Packet_cnt</td>
+            <td>송신 중인 패킷 개수</td>
+        </tr>
+        <tr>
+            <td>Packet_bytes</td>
+            <td>송신 중인 패킷들의 크기</td>
+        </tr>
+        <tr>
+            <td>MSG</td>
+            <td>송신 현황 시스템 메세지</td>
+        </tr>
     </tbody>
 </table>
 
