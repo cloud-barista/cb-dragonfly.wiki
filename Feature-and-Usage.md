@@ -2,7 +2,8 @@
 ### [CB-Dragonfly 활용 개요]
 ***
 
-![user_scenario](https://user-images.githubusercontent.com/69338107/129681952-d8660c83-3f3c-4c7e-9f44-db22b850ebc5.png)
+![Dragonfly 사용자 시나리오](https://user-images.githubusercontent.com/64886639/177666470-c545ac53-5a71-4b64-bcd3-e7aabab6734a.png)
+
 
 ***
 
@@ -46,11 +47,12 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
 - CB-Dragonfly는 모니터링 메트릭, CB-Dragonfly 환경 및 알림 설정 정보를 API 기반으로 조회할 수 있다. 
 #### (1) 모니터링 메트릭 조회
 - 모니터링 메트릭은 VM 에이전트로부터 다음과 같은 모니터링 메트릭들을 수집한다.
-  - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 52가지 메트릭
-  - MCIS 모니터링 메트릭: Cpu, Mem, Database, Network 등 12가지 메트릭
-  - [멀티클라우드 VM 모니터링 메트릭 Specs](Supported-Metrics)
+  - VM 모니터링 메트릭: Cpu, Mem, Disk I/O 등 57가지 메트릭
+  - MCIS 모니터링 메트릭: Cpu, Mem, Database, Network 등 16가지 메트릭
+  - MCK8S 모니터링 메트릭: Node, Pod 등 16가지 메트릭
+  - [멀티클라우드 모니터링 메트릭 종류](Supported-Metrics)
 - VM 모니터링 메트릭 조회 기능은 사용자에게 모니터링 메트릭 또는 메트릭들의 평균, 최소, 최대 값 등의 정보를 제공한다.
-  - 모니터링 메트릭 조회시 주요 입력 정보는 다음과 같다.
+  - 모니터링 메트릭 조회 시 주요 입력 정보는 다음과 같다.
     - 네임스페이스 이름: 예시) test_namespace
     - MCIS 이름: 예시) test_mcis_id
     - VM 이름: 예시) test_vm_id
@@ -60,7 +62,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
     ```
     curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu'
     ```
-  - 모니터링 메트릭 통계치 조회시 주요 입력 정보는 다음과 같다.
+  - 모니터링 메트릭 통계치 조회 시 주요 입력 정보는 다음과 같다.
     - 네임스페이스 이름: 예시) test_namespace
     - MCIS 이름: 예시) test_mcis_id
     - VM 이름: 예시) test_vm_id
@@ -73,7 +75,7 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
     curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/metric/cpu/info?periodType=min&statisticsCriteria=avg&duration=5m'
     ```
 - MCIS 모니터링 메트릭 조회 기능은 사용자에게 MCIS 모니터링 메트릭 값을 제공한다.
-- 조회시 주요 입력 정보는 다음과 같다.
+- 조회 시 주요 입력 정보는 다음과 같다.
   - 네임스페이스 이름: 예시) test_namespace
   - MCIS 이름: 예시) test_mcis_id
   - VM 이름: 예시) test_vm_id
@@ -83,7 +85,16 @@ CB-Dragonfly가 제공하는 주요 기능은 다음과 같고, 세부 내용은
     ```
     curl --location -g --request GET 'http://localhost:9090/dragonfly/ns/test_namespace/mcis/test_mcis_id/vm/test_vm_id/agent_ip/0.0.0.0/metric/cpu/mcis-monitoring-info'
     ```
-
+- MCK8S 모니터링 메트릭 조회 기능은 사용자에게 MCK8S 모니터링 메트릭 값을 제공한다.
+- 조회 시 주요 입력 정보는 다음과 같다.
+  - 네임스페이스 이름: 예시) test_ns
+  - MCK8S 이름: 예시) test_mck8s
+  - 조회하고자 하는 메트릭 이름: 예시) node, pod
+  - 조회하고자 하는 메트릭 분류 기준: 예시) cluster, node, namespace, pod
+- API 활용 예시
+    ```
+    curl --location --request GET 'http://13.125.246.184:30090/dragonfly/ns/test_ns/mck8s/test_mck8s/metric/node/info?groupBy=node&node=test_node&namespace=test_ns&pod=test_pod&periodType=m&statisticsCriteria=last&duration=5m'
+    ```
 #### (2) 모니터링 알림 설정 조회
 - 모니터링 알림 조회 기능은 사용자에게 모니터링 알람 이벤트 및 이벤트 핸들러 정보를 제공한다.
   - API 활용 예시
