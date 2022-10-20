@@ -11,6 +11,7 @@
   * Window Monitoring Agent Installer(until Cappuccino)
     * [Installer Guide](window-installer-guide)
     * [Installer Command Specs](installer-command-specs)
+    * [Configuration](window-configuration-guide)
   * CLI Tool Guide
     * [CLI Command Specs](cli-command-specs)
   * REST API Guide
