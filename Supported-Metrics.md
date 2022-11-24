@@ -293,7 +293,7 @@
     </tr>
     <tr>
         <td>memory_available_bytes</td>
-        <td>클러스터 구성 노드의 Memory 유휴량??</td>
+        <td>클러스터 구성 노드의 Memory 유휴량</td>
     </tr>
     <tr>
         <td>memory_working_set_bytes</td>
