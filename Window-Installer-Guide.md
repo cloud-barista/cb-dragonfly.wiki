@@ -16,7 +16,7 @@
 
   4. 설치된 Installer 바이너리 파일을 기반으로 Monitoring Agent를 설치합니다.
      ```
-     $ .\cbinstaller.exe install -dragonflyIP {{ Dragonfly IP }} -dragonflyPort {{ Dragonfly Port }} -namespace {{namespace}} -mcisID {{MCIS id}} -vmID {{VM id}} -cspType {{cspType}}
+     $ .\cbinstaller.exe install -dragonflyIP {{ Dragonfly IP }} -dragonflyPort {{ Dragonfly Port }} -namespace {{namespace}} -mcisID {{MCIS id}} -vmID {{VM id}} -cspType {{cspType}} -serviceType {{serviceType}}
      ```
   ![image](https://user-images.githubusercontent.com/69338107/196846465-23af6c28-f1f5-4166-9ec2-923383085b90.png)
 - Window Installer 는 Monitoring Agent 설치 후 Window Service 등록 및 Agent 구동까지 지원합니다.
