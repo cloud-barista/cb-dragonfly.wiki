@@ -32,5 +32,6 @@
   * [CB-Dragonfly FW Test for CafeLatte Release (v0.6.0)](CB-Dragonfly-FW-Test-for-CafeLatte-Release-(v0.6.0))
   * [CB-Dragonfly FW Test for Cloud-Barista My-Image](CB-Dragonfly-FW-Test-for-Cloud-Barista-MyImage)
 * [History](cb-dragonfly-history)
+* [Issue](cb-dragonfly-issue)
 ***
 * [How to install the monitoring agent manually](agent-manual-installation)
