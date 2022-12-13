@@ -26,6 +26,7 @@
               <td>Ubuntu</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td rowspan=2>Openstack</td>
@@ -38,39 +39,46 @@
               <td>Ubuntu</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td rowspan=2>Azure</td>
               <td>Debian</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td>Ubuntu</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td rowspan=2>IBM</td>
               <td>Debian</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td>Ubuntu</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td rowspan=2>Cloudit</td>
               <td>Debian</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
           <tr>
               <td>Ubuntu</td>
               <td>O</td>
               <td>O</td>
+              <td></td>
           </tr>
       </tbody>
   </table>
