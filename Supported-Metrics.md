@@ -1,4 +1,4 @@
-## VM 모니터링 메트릭
+## MCIS(VM) 모니터링 메트릭
 <table>
     <thead>
         <tr>
@@ -164,7 +164,7 @@
     </tbody>
 </table>
 
-## MCIS 모니터링 메트릭
+## MCIS (특화) 모니터링 메트릭
 
 <table>
     <thead>
@@ -594,5 +594,45 @@
         <td>file_write_speed</td>
         <td>클러스터 평균 파일 쓰기 속도</td>
     </tr>
+    </tbody>
+</table>
+
+## MCK8S 특화 모니터링 메트릭
+<table>
+    <thead>
+        <tr>
+            <th>분류</th>
+            <th>메트릭 종류</th>
+            <th>설명</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=2>Pod</td>
+            <td>pod_capacity</td>
+            <td>클러스터의 파드 생성 전체 용량</td>
+        </tr>
+        <tr>
+            <td>pod_available</td>
+            <td>클러스터의 파드 생성 가용량</td>
+        </tr>
+        <tr>
+            <td rowspan=2>File I/O</td>
+            <td>file_read_speed</td>
+            <td>클러스터의 평균 파일 읽기 속도</td>
+        </tr>
+        <tr>
+            <td>file_write_speed</td>
+            <td>클러스터의 평균 파일 쓰기 속도</td>
+        </tr>
+        <tr>
+            <td rowspan=2>Network</td>
+            <td>master_worker_rtt</td>
+            <td>클러스터의 워커 노드와 API 서버 사이의 평균 통신 시간</td>
+        </tr>
+        <tr>
+            <td>worker_worker_rtt</td>
+            <td>클러스터의 워커 노드 사이의 평균 통신 시간</td>
+        </tr>
     </tbody>
 </table>
