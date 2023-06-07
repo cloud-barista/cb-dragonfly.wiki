@@ -199,6 +199,32 @@
             <td>디스크 쓰기 시간</td>
             <td align="center">O</td>
         </tr>
+        <tr>
+            <td rowspan=5>Process</td>
+            <td>User</td>
+            <td>프로세스를 실행시킨 User 이름</td>
+            <td align="center">X</td>
+        </tr>
+        <tr>
+            <td>Pid</td>
+            <td>프로세스 아이디</td>
+            <td align="center">X</td>
+        </tr>
+        <tr>
+            <td>CPU Usage</td>
+            <td>프로세스가 사용 중인 CPU</td>
+            <td align="center">X</td>
+        </tr>
+        <tr>
+            <td>Memory Usage</td>
+            <td>프로세스가 사용 중인 메모리</td>
+            <td align="center">X</td>
+        </tr>
+        <tr>
+            <td>Command</td>
+            <td>프로세스를 실행시킨 명령어</td>
+            <td align="center">X</td>
+        </tr>
     </tbody>
 </table>
 
@@ -269,7 +295,7 @@
             <td align="center">X</td>
         </tr>
         <tr>
-            <td rowspan=2>Network</td>
+            <td rowspan=6>Network</td>
             <td>RTT</td>
             <td>단일 에이전트(VM)와의 통신 속도</td>
             <td align="center">O</td>
@@ -280,33 +306,6 @@
             <td align="center">O</td>
         </tr>
         <tr>
-            <td rowspan=5>Process</td>
-            <td>User</td>
-            <td>프로세스를 실행시킨 User 이름</td>
-            <td align="center">X</td>
-        </tr>
-        <tr>
-            <td>Pid</td>
-            <td>프로세스 아이디</td>
-            <td align="center">X</td>
-        </tr>
-        <tr>
-            <td>CPU Usage</td>
-            <td>프로세스가 사용 중인 CPU</td>
-            <td align="center">X</td>
-        </tr>
-        <tr>
-            <td>Memory Usage</td>
-            <td>프로세스가 사용 중인 메모리</td>
-            <td align="center">X</td>
-        </tr>
-        <tr>
-            <td>Command</td>
-            <td>프로세스를 실행시킨 명령어</td>
-            <td align="center">X</td>
-        </tr>
-        <tr>
-            <td rowspan=4>Network</td>
             <td>Destination IP</td>
             <td>송신 중인 목적지 IP</td>
             <td align="center">X</td>
