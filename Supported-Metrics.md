@@ -449,6 +449,21 @@
         <td>logsfs_usage_bytes</td>
         <td>파드 로그 저장 파일 시스템 사용량</td>
     </tr>
+    </tbody>
+</table>
+
+
+## MCK8S 특화 모니터링 메트릭 (윈도우 미지원)
+<table>
+    <thead>
+        <tr>
+            <th>분류</th>
+            <th>메트릭 종류</th>
+            <th>상세 메트릭 분류</th>
+            <th>설명</th>
+        </tr>
+    </thead>
+    <tbody>
     <tr>
         <td rowspan=9>Cluster</td>
         <td rowspan=2>Storage</td>
