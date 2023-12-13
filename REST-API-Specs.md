@@ -1,3 +1,6 @@
+### [ TBD (v0.8.0) ]
+- 멀티클라우드 인프라 모니터링(v0.8.0): https://documenter.getpostman.com/view/16665192/2s9YkjBPi8
+
 ### [ Cafe Latte (v0.6.0) ]
 - 멀티클라우드 인프라 모니터링(v0.6.0): https://documenter.getpostman.com/view/11342380/UzJFvJUi#a417c529-c362-4871-9477-2f13ddac8109
 
