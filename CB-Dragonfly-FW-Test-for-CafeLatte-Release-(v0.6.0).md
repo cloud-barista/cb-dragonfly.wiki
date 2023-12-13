@@ -24,7 +24,7 @@
                 <td><span style="color: green">Pass</span></td>
             </tr>
             <tr>
-                <td>에이전트 섦치 및 구동</td>
+                <td>에이전트 설치 및 구동</td>
                 <td>Go Binary, 컨테이너, 쿠버네티스 환경의 DF 기반 MCIS 에이전트 및 MCK8S 에이전트 통합 설치가 가능한가?</td>
                 <td><span style="color: green">Pass</span></td>
             </tr>
