@@ -12,7 +12,7 @@
   * [CB-Dragonfly Server Configuration(~affogato)](cb-dragonfly-server-configuration-affogato)
   * [CB-Dragonfly Server Configuration(cafelatte)](cb-dragonfly-server-configuration-cafelatte)
   * [CB-Dragonfly Server Configuration(cortado)](cb-dragonfly-server-configuration-cortado)
-  * [CB-Dragonfly Server Configuration(0.8.0)](cb-dragonfly-server-configuration-0.8.0)
+  * [CB-Dragonfly Server Configuration(chamomile)](cb-dragonfly-server-configuration-chamomile)
 
 - **멀티클라우드 모니터링 프레임워크(cb-dragonfly) Docker-Compose 실행**
 
